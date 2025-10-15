@@ -1,4 +1,4 @@
-#include<stdio.hgit>
+#include<stdio.h>
 int main(void){
-    printf("asslamualikum");
+    printf("walikuassalm");
 }
