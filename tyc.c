@@ -1,5 +1,5 @@
 #include<stdio.h>
 int main(){
-printf("asslamualikum");
+printf("walikumasskam");
 return 0;
 }
