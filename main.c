@@ -1,6 +1,6 @@
 #include<stdio.h>
 int main(){
 printf("brother");
-printf("nexus coding club");
+printf("helooo nexus");
 return 0;
 }
